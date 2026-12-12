@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Ջերմուկի ջրվեժը">
+  <defs>
+    <linearGradient id="jermukSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bae6fd"/>
+      <stop offset="0.65" stop-color="#e0f2fe"/>
+      <stop offset="1" stop-color="#f0fdfa"/>
+    </linearGradient>
+    <linearGradient id="jermukFall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f8fafc"/>
+      <stop offset="0.5" stop-color="#bae6fd"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="jermukPool" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="jermukRock" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#64748b"/>
+      <stop offset="1" stop-color="#334155"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#jermukSky)"/>
+  <circle cx="660" cy="94" r="46" fill="#fde68a" opacity="0.9"/>
+
+  <path d="M0 260 L150 180 L300 260 L460 190 L620 270 L800 210 L800 500 L0 500 Z" fill="#94a3b8" opacity="0.4"/>
+  <path d="M0 320 Q160 260 320 320 T640 320 T800 300 L800 500 L0 500 Z" fill="#475569" opacity="0.35"/>
+
+  <g fill="#166534">
+    <path d="M70 360 l26 -74 l26 74 z"/>
+    <path d="M120 380 l22 -62 l22 62 z"/>
+    <path d="M700 356 l26 -74 l26 74 z"/>
+    <path d="M648 380 l22 -62 l22 62 z"/>
+  </g>
+
+  <path d="M240 310 Q300 300 380 306 L420 500 L200 500 Z" fill="url(#jermukRock)"/>
+  <path d="M420 306 Q520 298 590 314 L620 500 L400 500 Z" fill="url(#jermukRock)"/>
+  <path d="M380 316 Q404 312 420 316 L440 500 L360 500 Z" fill="#1e293b"/>
+
+  <path d="M392 318 Q404 390 396 500 L462 500 Q452 386 448 318 Z" fill="url(#jermukFall)"/>
+  <g stroke="#f8fafc" stroke-width="4" stroke-linecap="round" opacity="0.8">
+    <path d="M406 340 q8 56 2 132"/>
+    <path d="M424 334 q8 60 4 140"/>
+    <path d="M440 338 q6 52 6 124"/>
+  </g>
+
+  <ellipse cx="424" cy="470" rx="180" ry="34" fill="url(#jermukPool)"/>
+  <g fill="#e0f2fe" opacity="0.85">
+    <circle cx="360" cy="452" r="5"/>
+    <circle cx="392" cy="464" r="4"/>
+    <circle cx="470" cy="458" r="5"/>
+    <circle cx="498" cy="470" r="4"/>
+    <circle cx="332" cy="472" r="4"/>
+  </g>
+
+  <g fill="#f1f5f9" opacity="0.9">
+    <ellipse cx="250" cy="120" rx="80" ry="14"/>
+    <ellipse cx="560" cy="150" rx="60" ry="11"/>
+  </g>
+</svg>

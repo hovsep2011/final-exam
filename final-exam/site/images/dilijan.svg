@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Դիլիջանի անտառները">
+  <defs>
+    <linearGradient id="dilijanSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9f99d"/>
+      <stop offset="0.6" stop-color="#ecfccb"/>
+      <stop offset="1" stop-color="#f0fdf4"/>
+    </linearGradient>
+    <linearGradient id="dilijanMist" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bbf7d0" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#86efac" stop-opacity="0.2"/>
+    </linearGradient>
+    <linearGradient id="dilijanRiver" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7dd3fc"/>
+      <stop offset="1" stop-color="#0ea5e9"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#dilijanSky)"/>
+  <circle cx="600" cy="110" r="60" fill="#fef08a" opacity="0.8"/>
+
+  <path d="M0 330 L170 220 L330 320 L500 210 L670 320 L800 250 L800 500 L0 500 Z" fill="#166534" opacity="0.35"/>
+  <path d="M0 380 L150 280 L310 380 L480 270 L650 380 L800 310 L800 500 L0 500 Z" fill="#166534" opacity="0.55"/>
+
+  <rect y="330" width="800" height="60" fill="url(#dilijanMist)"/>
+
+  <g fill="#14532d">
+    <path d="M110 380 l34 -92 l34 92 z"/>
+    <path d="M104 348 l40 -104 l40 104 z"/>
+    <path d="M230 398 l30 -80 l30 80 z"/>
+    <path d="M560 392 l32 -86 l32 86 z"/>
+    <path d="M676 400 l28 -74 l28 74 z"/>
+    <path d="M648 372 l36 -96 l36 96 z"/>
+    <path d="M380 380 l26 -70 l26 70 z"/>
+  </g>
+
+  <path d="M0 470 Q180 420 320 452 T640 440 T800 452 L800 500 L0 500 Z" fill="#15803d"/>
+  <path d="M-20 520 Q160 440 340 470 T820 460 L820 520 Z" fill="#14532d"/>
+  <path d="M0 500 Q220 400 400 460 T800 480 L800 500 Z" fill="#166534"/>
+
+  <path d="M320 500 Q360 430 460 400 Q540 378 620 380 Q700 384 800 360 L800 394 Q700 416 620 412 Q548 410 484 428 Q420 448 396 500 Z" fill="url(#dilijanRiver)" opacity="0.9"/>
+
+  <g stroke="#f8fafc" stroke-width="3" stroke-linecap="round" opacity="0.7">
+    <path d="M460 420 q12 -5 24 0"/>
+    <path d="M520 404 q12 -5 24 0"/>
+    <path d="M590 396 q12 -5 24 0"/>
+  </g>
+
+  <g fill="#dcfce7" opacity="0.9">
+    <circle cx="200" cy="440" r="4"/>
+    <circle cx="230" cy="456" r="3"/>
+    <circle cx="700" cy="450" r="4"/>
+    <circle cx="668" cy="466" r="3"/>
+  </g>
+</svg>

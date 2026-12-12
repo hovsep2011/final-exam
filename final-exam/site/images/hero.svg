@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700" role="img" aria-label="Լեռներ և լիճ մայրամուտին">
+  <defs>
+    <linearGradient id="heroSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1e1b4b"/>
+      <stop offset="0.42" stop-color="#7c2d12"/>
+      <stop offset="0.72" stop-color="#c2410c"/>
+      <stop offset="1" stop-color="#fdba74"/>
+    </linearGradient>
+    <radialGradient id="heroSunGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fef3c7" stop-opacity="0.95"/>
+      <stop offset="0.35" stop-color="#fdba74" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#fdba74" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="heroFar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6d28d9" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#7c2d12" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="heroMid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#312e81"/>
+      <stop offset="1" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="heroLake" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f97316" stop-opacity="0.7"/>
+      <stop offset="0.6" stop-color="#7c2d12" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#1e1b4b"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="700" fill="url(#heroSky)"/>
+  <circle cx="800" cy="470" r="310" fill="url(#heroSunGlow)"/>
+  <circle cx="800" cy="470" r="84" fill="#fef3c7"/>
+
+  <g fill="#fb923c" opacity="0.45">
+    <ellipse cx="420" cy="180" rx="180" ry="16"/>
+    <ellipse cx="1180" cy="140" rx="220" ry="14"/>
+    <ellipse cx="980" cy="255" rx="150" ry="11"/>
+    <ellipse cx="330" cy="300" rx="140" ry="10"/>
+  </g>
+
+  <path d="M0 520 L180 380 L320 470 L520 300 L700 470 L860 360 L1040 500 L1240 330 L1420 480 L1600 380 L1600 700 L0 700 Z" fill="url(#heroFar)"/>
+  <path d="M0 600 L160 470 L330 560 L520 420 L720 570 L900 470 L1100 590 L1300 450 L1480 570 L1600 500 L1600 700 L0 700 Z" fill="url(#heroMid)"/>
+
+  <rect y="596" width="1600" height="104" fill="url(#heroLake)"/>
+  <g stroke="#fdba74" stroke-linecap="round" opacity="0.55">
+    <path d="M700 622 h200" stroke-width="6"/>
+    <path d="M735 644 h130" stroke-width="5"/>
+    <path d="M762 664 h76" stroke-width="4"/>
+  </g>
+
+  <path d="M0 662 L240 622 L420 662 L700 612 L980 662 L1240 618 L1600 656 L1600 700 L0 700 Z" fill="#0f172a"/>
+
+  <g fill="#0f172a">
+    <path d="M262 500 l16 -26 l16 26 z"/>
+    <path d="M296 502 l13 -22 l13 22 z"/>
+    <path d="M1320 520 l15 -24 l15 24 z"/>
+  </g>
+
+  <g stroke="#0f172a" stroke-width="5" stroke-linecap="round" fill="none" opacity="0.85">
+    <path d="M1120 220 q14 -12 28 0 q14 -12 28 0"/>
+    <path d="M1180 262 q10 -9 21 0 q10 -9 21 0"/>
+    <path d="M520 300 q10 -9 21 0 q10 -9 21 0"/>
+  </g>
+</svg>

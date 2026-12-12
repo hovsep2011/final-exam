@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 500" role="img" aria-label="Աշնանային բլուրներ">
+  <defs>
+    <linearGradient id="g3Sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fcd34d"/>
+      <stop offset="1" stop-color="#fef3c7"/>
+    </linearGradient>
+    <linearGradient id="g3Hill1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f59e0b"/>
+      <stop offset="1" stop-color="#b45309"/>
+    </linearGradient>
+    <linearGradient id="g3Hill2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dc2626"/>
+      <stop offset="1" stop-color="#7f1d1d"/>
+    </linearGradient>
+    <linearGradient id="g3Hill3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a16207"/>
+      <stop offset="1" stop-color="#713f12"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="700" height="500" fill="url(#g3Sky)"/>
+  <circle cx="540" cy="110" r="58" fill="#f97316" opacity="0.85"/>
+
+  <path d="M0 260 Q140 190 300 265 T700 230 L700 500 L0 500 Z" fill="url(#g3Hill1)"/>
+  <path d="M0 330 Q180 250 360 335 T700 300 L700 500 L0 500 Z" fill="url(#g3Hill2)"/>
+  <path d="M0 410 Q200 330 400 415 T700 380 L700 500 L0 500 Z" fill="url(#g3Hill3)"/>
+
+  <path d="M310 500 Q330 430 390 400 Q440 376 500 372 Q560 370 620 340 L700 320 L700 348 Q600 372 540 378 Q470 386 420 412 Q370 438 356 500 Z" fill="#fed7aa" opacity="0.9"/>
+
+  <g fill="#7c2d12">
+    <path d="M120 330 l14 -26 l14 26 z"/>
+    <rect x="132" y="330" width="5" height="18"/>
+    <path d="M170 342 l12 -22 l12 22 z"/>
+    <rect x="180" y="342" width="4" height="15"/>
+    <path d="M560 300 l14 -26 l14 26 z"/>
+    <rect x="572" y="300" width="5" height="18"/>
+    <path d="M610 314 l11 -20 l11 20 z"/>
+    <rect x="619" y="314" width="4" height="14"/>
+  </g>
+
+  <g fill="#fef3c7" opacity="0.85">
+    <path d="M220 140 q10 -8 20 0 q10 -8 20 0" fill="none" stroke="#92400e" stroke-width="4" stroke-linecap="round"/>
+    <path d="M280 170 q8 -7 16 0 q8 -7 16 0" fill="none" stroke="#92400e" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <g fill="#fbbf24" opacity="0.85">
+    <ellipse cx="90" cy="300" rx="26" ry="8"/>
+    <ellipse cx="620" cy="270" rx="22" ry="7"/>
+    <ellipse cx="350" cy="470" rx="30" ry="8"/>
+  </g>
+</svg>

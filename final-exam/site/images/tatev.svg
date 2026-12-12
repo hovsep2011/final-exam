@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Տաթևի վանքը և ճոպանուղին">
+  <defs>
+    <linearGradient id="tatevSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fdba74"/>
+      <stop offset="0.55" stop-color="#fde68a"/>
+      <stop offset="1" stop-color="#fef3c7"/>
+    </linearGradient>
+    <linearGradient id="tatevCliff" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b45309"/>
+      <stop offset="1" stop-color="#78350f"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#tatevSky)"/>
+  <circle cx="430" cy="190" r="70" fill="#fb923c" opacity="0.85"/>
+
+  <path d="M0 260 L140 190 L280 262 L430 180 L580 268 L720 205 L800 250 L800 500 L0 500 Z" fill="#c2410c" opacity="0.35"/>
+  <path d="M0 320 L160 260 L330 330 L520 250 L700 330 L800 290 L800 500 L0 500 Z" fill="#9a3412" opacity="0.45"/>
+
+  <path d="M0 500 L0 380 Q120 340 220 372 Q330 406 420 380 L420 500 Z" fill="url(#tatevCliff)"/>
+  <path d="M800 500 L800 340 Q680 320 580 356 Q500 384 460 420 L460 500 Z" fill="url(#tatevCliff)"/>
+  <path d="M0 380 Q120 340 220 372 Q330 406 420 380" fill="none" stroke="#fbbf24" stroke-width="5" opacity="0.5"/>
+
+  <path d="M420 500 Q430 430 500 400 Q560 374 620 376 L620 500 Z" fill="#451a03" opacity="0.85"/>
+
+  <g transform="translate(548 232)">
+    <rect x="0" y="60" width="132" height="70" fill="#e7dcc0"/>
+    <rect x="0" y="60" width="132" height="70" fill="none" stroke="#b5a67d" stroke-width="3"/>
+    <rect x="16" y="80" width="16" height="26" rx="7" fill="#451a03"/>
+    <rect x="58" y="80" width="16" height="26" rx="7" fill="#451a03"/>
+    <rect x="100" y="80" width="16" height="26" rx="7" fill="#451a03"/>
+    <rect x="46" y="24" width="40" height="38" fill="#d6c7a1"/>
+    <path d="M38 26 Q66 -10 94 26 Z" fill="#a16207"/>
+    <path d="M66 -10 v-18 M57 -19 h18" stroke="#fef3c7" stroke-width="4" stroke-linecap="round"/>
+    <rect x="106" y="18" width="22" height="44" fill="#d6c7a1"/>
+    <path d="M102 20 L117 2 L132 20 Z" fill="#a16207"/>
+  </g>
+
+  <g stroke="#7c2d12" stroke-width="3">
+    <path d="M0 60 L800 190"/>
+  </g>
+  <g transform="translate(330 108)">
+    <rect x="0" y="0" width="34" height="24" rx="4" fill="#dc2626"/>
+    <rect x="6" y="4" width="22" height="10" rx="2" fill="#fef3c7"/>
+  </g>
+
+  <g fill="#7c2d12" opacity="0.8">
+    <path d="M140 456 l9 -16 l9 16 z"/>
+    <path d="M166 462 l8 -14 l8 14 z"/>
+    <path d="M720 436 l9 -16 l9 16 z"/>
+    <path d="M694 446 l8 -14 l8 14 z"/>
+  </g>
+
+  <g stroke="#451a03" stroke-width="4" stroke-linecap="round" fill="none" opacity="0.85">
+    <path d="M250 160 q10 -9 21 0 q10 -9 21 0"/>
+    <path d="M300 190 q8 -7 16 0 q8 -7 16 0"/>
+  </g>
+</svg>

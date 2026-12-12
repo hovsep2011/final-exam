@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Սևանավանքը լճի ափին">
+  <defs>
+    <linearGradient id="sevanSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="0.6" stop-color="#bae6fd"/>
+      <stop offset="1" stop-color="#fef9c3"/>
+    </linearGradient>
+    <linearGradient id="sevanLake" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0ea5e9"/>
+      <stop offset="0.5" stop-color="#0369a1"/>
+      <stop offset="1" stop-color="#075985"/>
+    </linearGradient>
+    <linearGradient id="sevanHill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a3a380"/>
+      <stop offset="1" stop-color="#6b7048"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#sevanSky)"/>
+  <circle cx="160" cy="92" r="44" fill="#fde68a" opacity="0.95"/>
+
+  <path d="M0 250 L110 170 L220 240 L340 160 L470 250 L600 180 L720 250 L800 210 L800 330 L0 330 Z" fill="#94a3b8" opacity="0.55"/>
+  <path d="M0 290 L140 230 L280 300 L420 220 L560 300 L700 240 L800 290 L800 360 L0 360 Z" fill="#64748b" opacity="0.45"/>
+
+  <rect y="316" width="800" height="184" fill="url(#sevanLake)"/>
+  <g stroke="#e0f2fe" stroke-linecap="round" opacity="0.5">
+    <path d="M70 370 h90" stroke-width="4"/>
+    <path d="M210 396 h70" stroke-width="3"/>
+    <path d="M420 380 h110" stroke-width="4"/>
+    <path d="M590 412 h80" stroke-width="3"/>
+    <path d="M130 430 h120" stroke-width="3"/>
+    <path d="M480 446 h90" stroke-width="3"/>
+  </g>
+
+  <path d="M470 330 Q560 270 690 300 Q760 316 800 330 L800 420 Q700 380 600 390 Q520 396 470 420 Z" fill="url(#sevanHill)"/>
+  <path d="M470 330 Q560 270 690 300 Q760 316 800 330 L800 420 Q700 380 600 390 Q520 396 470 420 Z" fill="none" stroke="#4a4f2e" stroke-width="3" opacity="0.4"/>
+
+  <g transform="translate(562 232)">
+    <rect x="0" y="52" width="108" height="58" fill="#e7dcc0"/>
+    <rect x="0" y="52" width="108" height="58" fill="none" stroke="#b5a67d" stroke-width="3"/>
+    <rect x="14" y="70" width="14" height="22" rx="6" fill="#78350f"/>
+    <rect x="44" y="70" width="14" height="22" rx="6" fill="#78350f"/>
+    <rect x="74" y="70" width="14" height="22" rx="6" fill="#78350f"/>
+    <rect x="36" y="22" width="36" height="34" fill="#d6c7a1"/>
+    <path d="M30 24 Q54 -8 78 24 Z" fill="#a16207"/>
+    <path d="M54 -8 v-16 M46 -16 h16" stroke="#fef3c7" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <g fill="#f8fafc" opacity="0.9">
+    <path d="M250 150 q10 -8 20 0 q10 -8 20 0" fill="none" stroke="#475569" stroke-width="4" stroke-linecap="round"/>
+    <path d="M330 120 q8 -7 16 0 q8 -7 16 0" fill="none" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <g fill="#0369a1" opacity="0.6">
+    <ellipse cx="200" cy="340" rx="60" ry="4"/>
+    <ellipse cx="640" cy="352" rx="80" ry="5"/>
+  </g>
+</svg>

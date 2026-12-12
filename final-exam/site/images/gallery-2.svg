@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 500" role="img" aria-label="Վրան աստղազարդ երկնքի տակ">
+  <defs>
+    <linearGradient id="g2Sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#020617"/>
+      <stop offset="0.55" stop-color="#1e1b4b"/>
+      <stop offset="1" stop-color="#312e81"/>
+    </linearGradient>
+    <linearGradient id="g2Tent" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fb923c"/>
+      <stop offset="1" stop-color="#ea580c"/>
+    </linearGradient>
+    <radialGradient id="g2Glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fde68a" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#fde68a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="700" height="500" fill="url(#g2Sky)"/>
+
+  <ellipse cx="380" cy="180" rx="340" ry="90" fill="#a78bfa" opacity="0.14" transform="rotate(-18 380 180)"/>
+  <ellipse cx="380" cy="180" rx="240" ry="46" fill="#c4b5fd" opacity="0.16" transform="rotate(-18 380 180)"/>
+
+  <g fill="#f8fafc">
+    <circle cx="80" cy="60" r="2.2"/><circle cx="160" cy="110" r="1.6"/>
+    <circle cx="240" cy="50" r="2"/><circle cx="320" cy="130" r="1.5"/>
+    <circle cx="410" cy="70" r="2.3"/><circle cx="500" cy="120" r="1.7"/>
+    <circle cx="580" cy="50" r="2"/><circle cx="640" cy="140" r="1.6"/>
+    <circle cx="120" cy="180" r="1.8"/><circle cx="210" cy="210" r="1.4"/>
+    <circle cx="300" cy="250" r="1.8"/><circle cx="470" cy="220" r="1.5"/>
+    <circle cx="560" cy="200" r="2"/><circle cx="630" cy="250" r="1.5"/>
+    <circle cx="60" cy="280" r="1.6"/><circle cx="360" cy="300" r="1.4"/>
+    <circle cx="150" cy="320" r="1.7"/><circle cx="520" cy="300" r="1.6"/>
+  </g>
+  <g fill="#fde68a">
+    <circle cx="240" cy="50" r="4" opacity="0.4"/>
+    <circle cx="500" cy="120" r="4" opacity="0.4"/>
+    <circle cx="80" cy="60" r="4" opacity="0.35"/>
+  </g>
+
+  <path d="M0 360 L120 260 L240 350 L380 250 L520 360 L640 280 L700 330 L700 500 L0 500 Z" fill="#0f172a"/>
+  <path d="M0 410 L150 340 L300 410 L470 330 L620 410 L700 380 L700 500 L0 500 Z" fill="#020617"/>
+
+  <ellipse cx="330" cy="430" rx="160" ry="40" fill="url(#g2Glow)" opacity="0.5"/>
+
+  <g transform="translate(240 340)">
+    <path d="M0 100 L84 0 L168 100 Z" fill="url(#g2Tent)"/>
+    <path d="M84 0 L168 100 L84 100 Z" fill="#c2410c"/>
+    <path d="M84 0 L84 100 L40 100 Z" fill="#fdba74" opacity="0.55"/>
+    <path d="M60 100 L84 34 L108 100 Z" fill="#431407" opacity="0.8"/>
+  </g>
+
+  <g fill="#0f172a">
+    <path d="M120 420 l16 -30 l16 30 z"/>
+    <path d="M540 430 l18 -34 l18 34 z"/>
+    <path d="M590 436 l13 -24 l13 24 z"/>
+  </g>
+
+  <circle cx="330" cy="300" r="60" fill="none" stroke="#e2e8f0" stroke-width="2" opacity="0.12"/>
+</svg>
